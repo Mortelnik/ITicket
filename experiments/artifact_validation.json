@@ -1,7 +1,7 @@
 {
   "recorded_metrics_match": true,
   "data_sha256": "f187c090e59581c2bbf3aa1377c8db4dd647464ecf2ae51bf8966e42e0ed6bc0",
-  "model_sha256": "2a45c56a8cdfed26dad59883c41a715f077e8fd8dc6dd0464ffd399cb0cec0a6",
+  "model_sha256": "814b8ea4c294447c0fa6b3acd906dc4e6c3acd45a9f7946799e67298da08fb24",
   "test_rows": 4289,
   "test_macro_f1": 0.6185,
   "test_weighted_f1": 0.622,

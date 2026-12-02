@@ -19,6 +19,10 @@ htmlcov/
 # OS
 .DS_Store
 
+# Личные материалы для репетиции защиты
+/presentation/rehearsal_questions.md
+/presentation/leader_cheatsheet.md
+
 # Модель — хранится в git как артефакт демо (16 МБ, осознанное решение,
 # описанное в README). Раскомментируйте, если размер станет проблемой:
 # artifacts/*.joblib
