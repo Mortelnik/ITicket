@@ -19,7 +19,10 @@ htmlcov/
 # OS
 .DS_Store
 
-# Личные материалы для репетиции защиты
+# Личные и служебные материалы подготовки
+/docs/assignment_checklist.md
+/presentation/questions.md
+/presentation/speech.md
 /presentation/rehearsal_questions.md
 /presentation/leader_cheatsheet.md
 

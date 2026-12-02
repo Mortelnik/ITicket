@@ -43,8 +43,8 @@ docker stop iticket
 docker rm iticket
 ```
 
-В GitHub Actions добавлены сборка, запуск контейнера и HTTP smoke-тест. Успешный удалённый CI нужно
-подтвердить после публикации изменений.
+В GitHub Actions добавлены сборка, запуск контейнера и HTTP smoke-тест.
+Успешный удалённый запуск CI отдельно не подтверждён.
 
 Docker healthcheck помечает контейнер unhealthy, но сам по себе не
 перезапускает работающий процесс. restart unless-stopped помогает при

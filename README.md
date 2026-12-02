@@ -174,8 +174,7 @@ docker rm iticket
 - [Тест-план и найденные проблемы](docs/test_plan.md)
 - [Деплой и мониторинг](docs/deployment_monitoring.md)
 - [Использование ИИ-ассистентов](docs/ai_usage.md)
-- [Проверка соответствия заданию](docs/assignment_checklist.md)
-- [Презентация](presentation/defense_updated_final.pptx) · [Текст выступления](presentation/speech.md) · [Вопросы к защите](presentation/questions.md)
+- [Презентация](presentation/defense_updated_final.pptx)
 
 ## Роли участников
 
